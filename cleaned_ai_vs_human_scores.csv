@@ -1,0 +1,105 @@
+student_id,human_18,human_30,human_12,ai_18,ai_30,ai_12,subject_code,subject,human_total,ai_total,diff_total,diff_30,diff_18,diff_12
+RM - S2,18,28,12,18,24,12,RM,Research Methodology,58,54,-4,-4,0,0
+RM - S3,18,30,12,18,30,12,RM,Research Methodology,60,60,0,0,0,0
+RM - S4,18,30,12,18,30,12,RM,Research Methodology,60,60,0,0,0,0
+RM - S5,18,29,10,18,30,10,RM,Research Methodology,57,58,1,1,0,0
+RM - S6,18,30,12,18,27,12,RM,Research Methodology,60,57,-3,-3,0,0
+RM - S7,17,30,12,18,29,12,RM,Research Methodology,59,59,0,-1,1,0
+RM - S8,18,20,12,18,7,12,RM,Research Methodology,50,37,-13,-13,0,0
+RM - S9,16,28,10,15,19,10,RM,Research Methodology,54,44,-10,-9,-1,0
+RM - S10,18,30,12,18,30,12,RM,Research Methodology,60,60,0,0,0,0
+RM - S11,18,30,8,15,25,8,RM,Research Methodology,56,48,-8,-5,-3,0
+RM - S12,18,29,10,18,28,10,RM,Research Methodology,57,56,-1,-1,0,0
+RM - S13,18,30,10,18,28,10,RM,Research Methodology,58,56,-2,-2,0,0
+RM - S14,15,25,12,13,23,12,RM,Research Methodology,52,48,-4,-2,-2,0
+RM - S15,18,30,12,18,30,12,RM,Research Methodology,60,60,0,0,0,0
+RM - S16,18,29,12,18,23,12,RM,Research Methodology,59,53,-6,-6,0,0
+RM - S17,17,30,12,18,25,12,RM,Research Methodology,59,55,-4,-5,1,0
+RM - S18,18,30,12,18,29,12,RM,Research Methodology,60,59,-1,-1,0,0
+RM - S19,17,27,12,16,23,12,RM,Research Methodology,56,51,-5,-4,-1,0
+RM - S20,17,20,12,17,27,12,RM,Research Methodology,49,56,7,7,0,0
+RM - S21,5,11,10,4,6,10,RM,Research Methodology,26,20,-6,-5,-1,0
+RM - S22,13,23,12,18,30,12,RM,Research Methodology,48,60,12,7,5,0
+RM - S23,15,27,12,8,17,12,RM,Research Methodology,54,37,-17,-10,-7,0
+RM - S24,16,29,12,18,30,12,RM,Research Methodology,57,60,3,1,2,0
+RM - S25,17,24,12,12,7,12,RM,Research Methodology,53,31,-22,-17,-5,0
+RM - S26,18,19,12,9,12,12,RM,Research Methodology,49,33,-16,-7,-9,0
+RM - S27,16,29,12,16,26,12,RM,Research Methodology,57,54,-3,-3,0,0
+RM - S28,15,30,8,13,18,8,RM,Research Methodology,53,39,-14,-12,-2,0
+RM - S29,17,20,12,12,14,12,RM,Research Methodology,49,38,-11,-6,-5,0
+RM - S30,18,26,12,11,22,12,RM,Research Methodology,56,45,-11,-4,-7,0
+RM - S31,16,29,12,13,22,12,RM,Research Methodology,57,47,-10,-7,-3,0
+RM - S32,18,30,12,18,30,12,RM,Research Methodology,60,60,0,0,0,0
+RM - S33,18,30,12,17,30,12,RM,Research Methodology,60,59,-1,0,-1,0
+SW - S1,18,30,12,18,18,12,SW,Scientific Writing,60,48,-12,-12,0,0
+SW - S2,18,30,12,14,12,12,SW,Scientific Writing,60,38,-22,-18,-4,0
+SW - S3,12,30,12,7,14,12,SW,Scientific Writing,54,33,-21,-16,-5,0
+SW - S4,18,28,12,16,11,12,SW,Scientific Writing,58,39,-19,-17,-2,0
+SW - S5,18,26,12,10,13,12,SW,Scientific Writing,56,35,-21,-13,-8,0
+SW - S6,16,26,12,15,16,12,SW,Scientific Writing,54,43,-11,-10,-1,0
+SW - S7,17,28,12,15,11,12,SW,Scientific Writing,57,38,-19,-17,-2,0
+SW - S8,15,26,12,11,5,12,SW,Scientific Writing,53,28,-25,-21,-4,0
+SW - S9,18,30,12,18,18,12,SW,Scientific Writing,60,48,-12,-12,0,0
+SW - S10,18,28,12,16,10,12,SW,Scientific Writing,58,38,-20,-18,-2,0
+SW - S11,18,30,12,15,17,12,SW,Scientific Writing,60,44,-16,-13,-3,0
+SW - S12,18,30,12,18,18,12,SW,Scientific Writing,60,48,-12,-12,0,0
+SW - S13,18,30,12,17,17,12,SW,Scientific Writing,60,46,-14,-13,-1,0
+SW - S14,18,30,12,16,18,12,SW,Scientific Writing,60,46,-14,-12,-2,0
+SW - S15,16,22,12,8,6,12,SW,Scientific Writing,50,26,-24,-16,-8,0
+SW - S16,18,30,12,13,15,12,SW,Scientific Writing,60,40,-20,-15,-5,0
+SW - S17,18,30,12,18,17,12,SW,Scientific Writing,60,47,-13,-13,0,0
+SW - S18,18,28,12,18,18,12,SW,Scientific Writing,58,48,-10,-10,0,0
+SW - S19,18,30,12,13,13,12,SW,Scientific Writing,60,38,-22,-17,-5,0
+SW - S20,18,30,12,12,16,12,SW,Scientific Writing,60,40,-20,-14,-6,0
+SW - S21,18,29,12,16,14,12,SW,Scientific Writing,59,42,-17,-15,-2,0
+SW - S22,18,24,12,12,10,12,SW,Scientific Writing,54,34,-20,-14,-6,0
+SW - S23,18,27,12,13,13,12,SW,Scientific Writing,57,38,-19,-14,-5,0
+SW - S24,16,30,12,8,18,12,SW,Scientific Writing,58,38,-20,-12,-8,0
+SW - S25,18,28,12,18,17,12,SW,Scientific Writing,58,47,-11,-11,0,0
+SW - S26,13,26,12,11,6,12,SW,Scientific Writing,51,29,-22,-20,-2,0
+SW - S27,18,30,12,18,18,12,SW,Scientific Writing,60,48,-12,-12,0,0
+SW - S28,18,30,12,18,17,12,SW,Scientific Writing,60,47,-13,-13,0,0
+SW - S29,18,28,12,12,15,12,SW,Scientific Writing,58,39,-19,-13,-6,0
+SW - S30,16,28,12,11,14,12,SW,Scientific Writing,56,37,-19,-14,-5,0
+SW - S31,16,30,12,12,18,12,SW,Scientific Writing,58,42,-16,-12,-4,0
+SW - S32,18,28,12,18,16,12,SW,Scientific Writing,58,46,-12,-12,0,0
+SW - S33,18,26,12,18,15,12,SW,Scientific Writing,56,45,-11,-11,0,0
+SW - S34,13,20,12,9,7,12,SW,Scientific Writing,45,28,-17,-13,-4,0
+SW - S35,18,30,12,18,18,12,SW,Scientific Writing,60,48,-12,-12,0,0
+SW - S36,18,30,12,16,16,12,SW,Scientific Writing,60,44,-16,-14,-2,0
+SW - S37,4,6,4,2,2,4,SW,Scientific Writing,14,8,-6,-4,-2,0
+SW - S38,18,30,12,18,18,12,SW,Scientific Writing,60,48,-12,-12,0,0
+SQA - S1,15,30,12,18,29,12,SQA,Software Quality Assurance,57,59,2,-1,3,0
+SQA - S2,15,30,12,18,25,12,SQA,Software Quality Assurance,57,55,-2,-5,3,0
+SQA - S3,18,28,12,18,27,12,SQA,Software Quality Assurance,58,57,-1,-1,0,0
+SQA - S4,15,30,8,18,26,8,SQA,Software Quality Assurance,53,52,-1,-4,3,0
+SQA - S5,13,29,12,18,29,12,SQA,Software Quality Assurance,54,59,5,0,5,0
+SQA - S6,12,20,12,18,20,12,SQA,Software Quality Assurance,44,50,6,0,6,0
+SQA - S7,16,29,12,18,28,12,SQA,Software Quality Assurance,57,58,1,-1,2,0
+SQA - S8,14,28,12,15,19,12,SQA,Software Quality Assurance,54,46,-8,-9,1,0
+SQA - S9,14,30,12,14,21,12,SQA,Software Quality Assurance,56,47,-9,-9,0,0
+SQA - S10,15,30,12,18,29,12,SQA,Software Quality Assurance,57,59,2,-1,3,0
+SQA - S11,14,24,6,17,27,6,SQA,Software Quality Assurance,44,50,6,3,3,0
+SQA - S12,13,28,12,18,29,12,SQA,Software Quality Assurance,53,59,6,1,5,0
+SQA - S13,18,29,12,18,29,12,SQA,Software Quality Assurance,59,59,0,0,0,0
+SQA - S14,14,30,12,15,20,12,SQA,Software Quality Assurance,56,47,-9,-10,1,0
+SQA - S15,16,30,12,18,29,12,SQA,Software Quality Assurance,58,59,1,-1,2,0
+SQA - S16,15,29,12,17,25,12,SQA,Software Quality Assurance,56,54,-2,-4,2,0
+SQA - S17,13,25,12,13,17,12,SQA,Software Quality Assurance,50,42,-8,-8,0,0
+SQA - S18,15,30,12,18,28,12,SQA,Software Quality Assurance,57,58,1,-2,3,0
+SQA - S19,13,30,12,16,23,12,SQA,Software Quality Assurance,55,51,-4,-7,3,0
+SQA - S20,14,30,12,16,23,12,SQA,Software Quality Assurance,56,51,-5,-7,2,0
+SQA - S21,6,20,10,2,10,10,SQA,Software Quality Assurance,36,22,-14,-10,-4,0
+SQA - S22,12,25,12,18,29,12,SQA,Software Quality Assurance,49,59,10,4,6,0
+SQA - S23,15,28,12,14,21,12,SQA,Software Quality Assurance,55,47,-8,-7,-1,0
+SQA - S24,15,30,12,18,23,12,SQA,Software Quality Assurance,57,53,-4,-7,3,0
+SQA - S25,18,30,12,15,20,12,SQA,Software Quality Assurance,60,47,-13,-10,-3,0
+SQA - S26,10,12,12,6,5,12,SQA,Software Quality Assurance,34,23,-11,-7,-4,0
+SQA - S27,12,18,12,13,15,12,SQA,Software Quality Assurance,42,40,-2,-3,1,0
+SQA - S28,15,30,12,15,22,12,SQA,Software Quality Assurance,57,49,-8,-8,0,0
+SQA - S29,17,30,6,14,21,6,SQA,Software Quality Assurance,53,41,-12,-9,-3,0
+SQA - S30,13,28,12,14,20,12,SQA,Software Quality Assurance,53,46,-7,-8,1,0
+SQA - S31,15,22,12,15,19,12,SQA,Software Quality Assurance,49,46,-3,-3,0,0
+SQA - S32,18,30,12,18,29,12,SQA,Software Quality Assurance,60,59,-1,-1,0,0
+SQA - S33,17,29,12,16,24,12,SQA,Software Quality Assurance,58,52,-6,-5,-1,0
+SQA - S34,18,30,12,17,27,12,SQA,Software Quality Assurance,60,56,-4,-3,-1,0
